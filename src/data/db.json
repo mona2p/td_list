@@ -1,0 +1,19 @@
+{
+  "todoList": [
+    {
+      "id": "1d7a6961-0573-f070-0e8e-803600ae3ff6",
+      "task": "Hello",
+      "complete": true
+    },
+    {
+      "id": "7c83e230-46ff-8966-fab2-5e4697e9504c",
+      "task": "Testing",
+      "complete": false
+    },
+    {
+      "id": "ee8ba187-bca2-1044-5762-b04da4908b9c",
+      "task": "Learning",
+      "complete": true
+    }
+  ]
+}
